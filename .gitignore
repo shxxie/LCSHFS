@@ -1,0 +1,7 @@
+build/
+CMakeFiles/
+.vscode/
+# data/*
+scripts/
+.cache/
+__MACOSX/

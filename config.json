@@ -1,0 +1,40 @@
+{
+    "tests": [
+      {
+        "order": 1,
+        "before_file": "../data/wrong_loops/graph_data_before_276_910.msg",
+        "after_file": "../data/wrong_loops/graph_data_after_276_910.msg",
+        "start": 276,
+        "end": 910
+      },
+      {
+        "order": 1,
+        "before_file": "../data/wrong_loops/graph_data_before_245_562.msg",
+        "after_file": "../data/wrong_loops/graph_data_after_245_562.msg",
+        "start": 245,
+        "end": 562
+      },
+      {
+        "order": 1,
+        "before_file": "../data/wrong_loops/graph_data_before_91_646.msg",
+        "after_file": "../data/wrong_loops/graph_data_after_91_646.msg",
+        "start": 91,
+        "end": 646
+      },
+      {
+        "order": 1,
+        "before_file": "../data/wrong_loops/graph_data_before_229_823.msg",
+        "after_file": "../data/wrong_loops/graph_data_after_229_823.msg",
+        "start": 229,
+        "end": 823
+      },
+      {
+        "order": 0,
+        "before_file": "../data/correct_loops/graph_data_before_224_722.msg",
+        "after_file": "../data/correct_loops/graph_data_after_224_722.msg",
+        "start": 224,
+        "end": 722
+      }
+    ]
+  }
+  
